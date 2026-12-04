@@ -6,6 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&display=swap" rel="stylesheet">
+
 </head>
 
 <body>
@@ -60,6 +65,18 @@
                 </ul>
             </li>
 
+
+            <li class="dropdown"><a href="#">JS Topics &#9660;</a>
+                <ul class="dropdown-menu">
+                    <li><a href="/JS_Topics/JS-Intro.php">JS Introduction</a></li>
+                    <li><a href="/JS_Topics/JS-variables.php">JS Variables</a></li>
+                    <li><a href="/JS_Topics/JS-conditions.php">JS Conditions</a></li>
+                    <li><a href="/JS_Topics/JS-loops.php">JS Loops</a></li>
+                <li><a href="/JS_Topics/JS-Objects.php">JS-Objects</a></li>
+                </ul>
+            </li>
+
+
             <li>
                 <a href="/signup.php">Sign Up</a>
 
@@ -74,7 +91,7 @@
             </li>
 
             <li>
-            <li><a href="/downloads.php">Downloads</a></li>
+                <!-- <li><a href="/downloads.php">Downloads</a></li> -->
             </li>
         </ul>
 

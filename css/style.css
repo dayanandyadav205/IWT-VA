@@ -4,7 +4,8 @@
 }
 
 body {
-    font-family: sans-serif;
+    font-family: "Agrave Pro", cursive;
+
 }
 
 header {
@@ -71,7 +72,7 @@ nav ul a:hover {
 .dropdown-menu {
     display: none;
     position: absolute;
-    width: 150%;
+    width: 250%;
     background-color: navy;
 }
 
@@ -205,7 +206,8 @@ footer p {
     }
 
     label[for="menu"] {
-        display: inline-block
+        display: inline-block;
+
     }
 
 
@@ -264,7 +266,7 @@ footer p {
 
     .article2-child {
         position: absolute;
-        left: 455px;
+        left: 480px;
         top: -10px;
         background-color: red;
         color: white;

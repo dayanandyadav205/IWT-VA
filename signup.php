@@ -35,7 +35,7 @@ include 'connection.php';
     <main>
         <fieldset>
             <legend>Sign Up</legend>
-            <form action="#" method="POST" name="f1" onsubmit="return chkpwd()" autocomplete="on">
+            <form action="#" method="POST" name="f1" onsubmit="return confirm('Do you want to Save the information in Database');"  autocomplete="on">
                 <input type="text" name="fname" required placeholder="First Name" required>
 
                 <br><br><input type="text" name="lname" required placeholder="Last Name" required>
