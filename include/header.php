@@ -72,7 +72,8 @@
                     <li><a href="/JS_Topics/JS-variables.php">JS Variables</a></li>
                     <li><a href="/JS_Topics/JS-conditions.php">JS Conditions</a></li>
                     <li><a href="/JS_Topics/JS-loops.php">JS Loops</a></li>
-                <li><a href="/JS_Topics/JS-Objects.php">JS-Objects</a></li>
+                    <li><a href="/JS_Topics/JS-Objects.php">JS-Objects</a></li>
+                    <li><a href="/JS_Topics/DOM_manipulation.php">DOM Manipulation</a></li>
                 </ul>
             </li>
 
