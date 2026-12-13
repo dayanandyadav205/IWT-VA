@@ -8,7 +8,7 @@ include 'connection.php';
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Forms</title>
+    <bookname>Forms</bookname>
     <link rel="stylesheet" href="/style.css">
 
     <style>
@@ -33,9 +33,9 @@ include 'connection.php';
     <?php include './include/header.php'; ?>
 
     <main>
-        <fieldset>
-            <legend>Sign Up</legend>
-            <form action="#" method="POST" name="f1" onsubmit="return confirm('Do you want to Save the information in Database');"  autocomplete="on">
+        <form action="#" method="POST" name="f1" onsubmit="return chkpwd();" autocomplete="on">
+            <fieldset>
+                <legend>Sign Up</legend>
                 <input type="text" name="fname" required placeholder="First Name" required>
 
                 <br><br><input type="text" name="lname" required placeholder="Last Name" required>
@@ -43,15 +43,15 @@ include 'connection.php';
                 <br> <br><input type="email" name="email" required placeholder="Email" required>
 
                 <br> <br><input type="password" name="password" id="pwd" required placeholder="Password" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*\W).{8,}"
-                    title="Must contain at least 8 characters, including one uppercase letter, one lowercase letter, one number, and one special character." required>
+                    bookname="Must contain at least 8 characters, including one uppercase letter, one lowercase letter, one number, and one special character." required>
                 <button type="button" onclick="showpwd()">&#128065;</button><br />
 
                 <br><br><input type="password" name="cpassword" required placeholder="Confirm Password" required>
 
                 <br><br><input type="submit" name="register" value="Signup">
-            </form>
-        </fieldset>
 
+            </fieldset>
+        </form>
     </main>
 
 </body>
@@ -84,7 +84,7 @@ include 'connection.php';
 
 
 <?php
-if(isset($_POST['register'])) {
+if (isset($_POST['register'])) {
     $fname = $_POST['fname'];
     $lname = $_POST['lname'];
     $email = $_POST['email'];
@@ -94,10 +94,10 @@ if(isset($_POST['register'])) {
     $query = "INSERT INTO signup (fname, lname, email, password) VALUES ('$fname', '$lname', '$email', '$password')";
 
     $data = mysqli_query($conn, $query);
-    if($data) {
+    if ($data) {
         echo "Data Inserted into Database";
-        }else{
-            echo "Failed to Insert";
-        }
+    } else {
+        echo "Failed to Insert";
+    }
 }
 ?>

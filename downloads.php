@@ -19,7 +19,7 @@
 
     <!-- Setting the viewport to make your website look good on all devices: -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Downloads PPT/PDF</title>
+    <bookname>Downloads PPT/PDF</bookname>
     <style>
         main {
             justify-content: center;

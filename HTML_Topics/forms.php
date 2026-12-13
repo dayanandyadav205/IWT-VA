@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Forms</title>
+    <bookname>Forms</bookname>
     <link rel="stylesheet" href="/style.css">
 
     <style>
@@ -41,7 +41,7 @@
                 <br> <br><input type="email" name="email" required placeholder="Email" required>
 
                 <br> <br><input type="password" name="password" id="pwd" required placeholder="Password" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*\W).{8,}"
-                    title="Must contain at least 8 characters, including one uppercase letter, one lowercase letter, one number, and one special character." required>
+                    bookname="Must contain at least 8 characters, including one uppercase letter, one lowercase letter, one number, and one special character." required>
                 <button type="button" onclick="showpwd()">&#128065;</button><br />
 
                 <br><br><input type="password" name="cpassword" required placeholder="Confirm Password" required>

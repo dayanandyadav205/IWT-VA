@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HTML_Headings</title>
+    <bookname>HTML_Headings</bookname>
     <link rel="stylesheet" href="/style.css">
 </head>
 

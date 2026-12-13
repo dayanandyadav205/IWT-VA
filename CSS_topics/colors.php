@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Colors</title>
+    <bookname>Colors</bookname>
     <style>
         body {
             background-color: #F8F9FA;

@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <bookname>Document</bookname>
     <link rel="stylesheet" href="/css/style.css">
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -74,13 +74,35 @@
                     <li><a href="/JS_Topics/JS-loops.php">JS Loops</a></li>
                     <li><a href="/JS_Topics/JS-Objects.php">JS-Objects</a></li>
                     <li><a href="/JS_Topics/DOM_manipulation.php">DOM Manipulation</a></li>
+                    <li><a href="/JS_Topics/form-validation.php">Form Validation</a></li>
+                    <li><a href="/JS_Topics/DHTML.php">DHTML</a></li>
+                    <li><a href="/JS_Topics/events.php">JS Events</a></li>
+                </ul>
+            </li>
+
+
+            <li class="dropdown"><a href="#">XML &#9660;</a>
+                <ul class="dropdown-menu">
+                    <li><a href="/IWT_XML_Code/index.php">XML application</a></li>
+
+                </ul>
+            </li>
+
+            <li class="dropdown"><a href="#">PHP Topics &#9660;</a>
+                <ul class="dropdown-menu">
+                    <li><a href="/PHP_Topics/Simple_Program.php">Simple Program</a></li>
+                    <li><a href="/PHP_Topics/decisions.php">Decisions & Looping</a></li>
                 </ul>
             </li>
 
 
             <li>
                 <a href="/signup.php">Sign Up</a>
+            </li>
 
+
+            <li>
+                <a href="/signup.php">Sign Up</a>
             </li>
 
             <li>
@@ -89,10 +111,6 @@
 
             <li>
                 <a href="/contact.php">Contact Us</a>
-            </li>
-
-            <li>
-                <!-- <li><a href="/downloads.php">Downloads</a></li> -->
             </li>
         </ul>
 
