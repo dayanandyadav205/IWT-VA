@@ -1,15 +1,13 @@
 <?xml version="1.0"?>
-
 <?xml-stylesheet type="text/xsl" href="books.xsl"?>
-
-<catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-         xsi:noNamespaceSchemaLocation="books.xsd">
+<?xml-model href="books.xsd" type="application/xml" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<catalog >
          
    <book>
       <author>Gambardella, Matthew</author>
       <bookname>XML Developer's Guide</bookname>
       <genre>Computer</genre>
-      <price>5.0</price>
+      <price>5.0000</price>
       <publish_date>2000-10-01</publish_date>
       <description>An in-depth look at creating applications with XML.</description>
    </book>

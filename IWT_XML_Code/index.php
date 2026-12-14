@@ -8,7 +8,6 @@
 
 <body>
 
-  <?php include '../include/header.php'; ?>
 
   <?php
   $xml = new DOMDocument();
@@ -22,7 +21,6 @@
   echo $proc->transformToXML($xml);
   ?>
 
-  <?php include '../include/footer.php'; ?>
 </body>
 
 </html>

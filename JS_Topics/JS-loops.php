@@ -12,7 +12,7 @@
 
     <main>
         <h1>JS loops</h1>
-        <h2>While loop</h2>
+        <h2 id="loopName"></h2>
         <h3>To calculate the percentage of student</h3>
         <label>TOC Marks</label>
         <input type="number" class="Marks" placeholder="Out of 100">
@@ -25,14 +25,12 @@
         <br />
         <label>IWT Marks</label>
         <input type="number" class="Marks" placeholder="Out of 100">
-
         <p id="result">Percentage1: </p>
-        <button onclick="calculatePercentageDoWhileLoop()">Calculate Percentage</button>
-
+        <button onclick="calculatePercentageForEach()">Calculate Percentage</button>
     </main>
 
     <script>
-        function calculatePercentage() {
+        function calculatePercentageFor() {
             let inputs = document.getElementsByClassName('Marks');
             let obtainedMarks = 0;
             const grandTotal = 400;
@@ -46,10 +44,40 @@
                 }
                 obtainedMarks += mark;
             }
-
             let percentage = obtainedMarks / grandTotal * 100;
-
             document.getElementById('result').innerHTML = "Percentage: " + percentage;
+            document.getElementById("loopName").innerHTML = "JS For Loop Example";
+        }
+    </script>
+
+    <script>
+        function calculatePercentageForEach() {
+            // querySelectorAll returns a NodeList, which supports .forEach() natively
+            let inputs = document.querySelectorAll('.Marks');
+            let obtainedMarks = 0;
+            let isValid = true;
+            const grandTotal = 400;
+
+            inputs.forEach(function(input) {
+                // Skip remaining checks if an invalid mark was already found
+                if (!isValid) return;
+
+                let mark = parseFloat(input.value);
+
+                if (isNaN(mark) || mark < 0 || mark > 100) {
+                    alert("Please Enter the marks between 0 & 100");
+                    isValid = false;
+                    return;
+                }
+                obtainedMarks += mark;
+            });
+
+            // Stop function execution if validation failed
+            if (!isValid) return;
+
+            let percentage = (obtainedMarks / grandTotal) * 100;
+            document.getElementById('result').innerHTML = "Percentage: " + percentage.toFixed(2) + "%";
+            document.getElementById("loopName").innerHTML = "JS Foreach Loop Example";
         }
     </script>
 
@@ -74,6 +102,7 @@
 
             let percentage = obtainedMarks / grandTotal * 100;
             document.getElementById('result').innerHTML = +percentage + "%";
+            document.getElementById("loopName").innerHTML = "JS While Loop Example";
 
         }
     </script>
@@ -98,13 +127,12 @@
                 i++;
             } while (i < inputs.length);
 
-
             let percentage = obtainedMarks / grandTotal * 100;
-            document.getElementById('result').innerHTML ="Percentage using Do While loop: " +percentage.toFixed(2) + "%";
+            document.getElementById('result').innerHTML = "Percentage using Do While loop: " + percentage.toFixed(2) + "%";
+            document.getElementById("loopName").innerHTML = "JS Do While Loop Example";
 
         }
     </script>
-
 
     <?php include '../include/footer.php'; ?>
 

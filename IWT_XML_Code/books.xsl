@@ -8,8 +8,8 @@
         <title>Book Catalog</title>
         <style>
           body { 
-            font-family: Arial, sans-serif; 
-            margin: 20px; 
+            <!-- font-family: Arial, sans-serif;  -->
+            <!-- margin: 80px;  -->
           }
 
           table { 
@@ -29,7 +29,7 @@
           }
 
           tr:nth-child(even) { 
-            background-color: #f9f9f9; 
+            background-color: yellow; 
           }
         </style>
       </head>

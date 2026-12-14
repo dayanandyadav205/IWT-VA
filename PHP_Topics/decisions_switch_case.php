@@ -8,6 +8,8 @@
 </head>
 
 <body>
+    <?php include '../include/header.php'; ?>
+
     <h1>Decisions & Looping</h1>
 
     <h2>Switch case</h2>
@@ -30,6 +32,9 @@
         }
     }
     ?>
+
+    <?php include '../include/footer.php'; ?>
+
 </body>
 
 </html>

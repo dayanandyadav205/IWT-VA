@@ -91,27 +91,42 @@
             <li class="dropdown"><a href="#">PHP Topics &#9660;</a>
                 <ul class="dropdown-menu">
                     <li><a href="/PHP_Topics/Simple_Program.php">Simple Program</a></li>
-                    <li><a href="/PHP_Topics/decisions.php">Decisions & Looping</a></li>
-                </ul>
+                    <li>................................................</li>
+                    <li><a href="/PHP_Topics/decisions_if.php">if Conditions</a></li>
+                    <li><a href="/PHP_Topics/decisions_if_else.php">if...else Conditions</a></li>
+                    <li><a href="/PHP_Topics/decisions_if_else_if.php">if...else...if Conditions</a></li>
+                    <li><a href="/PHP_Topics/decisions_switch_case.php">switch case Conditions</a></li>
+                    <li>................................................</li>
+                    <li><a href="/PHP_Topics/loops_for.php">For Loop</a></li>
+                    <li><a href="/PHP_Topics/loops_foreach.php">Foreach Loop</a></li>
+                    <li><a href="/PHP_Topics/loops_while.php">While Loop</a></li>
+                    <li><a href="/PHP_Topics/loop_doWhile.php">Do While Loop</a></li>
+                    <li>................................................</li>
+                    <li><a href="/PHP_Topics/arrays.php">Arrays</a></li>
+                    <li>................................................</li>
+                    <li><a href="/PHP_Topics/functions.php">Functions</a></li>
+
             </li>
+        </ul>
+        </li>
 
 
-            <li>
-                <a href="/signup.php">Sign Up</a>
-            </li>
+        <li>
+            <a href="/signup.php">Sign Up</a>
+        </li>
 
 
-            <li>
-                <a href="/signup.php">Sign Up</a>
-            </li>
+        <li>
+            <a href="/signup.php">Sign Up</a>
+        </li>
 
-            <li>
-                <a href="/login.php">Login</a>
-            </li>
+        <li>
+            <a href="/login.php">Login</a>
+        </li>
 
-            <li>
-                <a href="/contact.php">Contact Us</a>
-            </li>
+        <li>
+            <a href="/contact.php">Contact Us</a>
+        </li>
         </ul>
 
     </nav>
