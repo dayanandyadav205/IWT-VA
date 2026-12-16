@@ -8,96 +8,99 @@ include 'connection.php';
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <bookname>Forms</bookname>
-    <link rel="stylesheet" href="/style.css">
-
+    <title>Sign Up</title>
     <style>
-        main {
-            padding: 20px;
-        }
-
         fieldset {
+            width: 70%;
             padding: 20px;
-            width: 50%;
         }
 
-        input {
-            width: 250px;
-            height: 30px;
+        input,
+        p {
+            font-size: 25px;
         }
     </style>
-
 </head>
 
 <body>
     <?php include './include/header.php'; ?>
-
     <main>
-        <form action="#" method="POST" name="f1" onsubmit="return chkpwd();" autocomplete="on">
-            <fieldset>
-                <legend>Sign Up</legend>
-                <input type="text" name="fname" required placeholder="First Name" required>
+        <fieldset>
+            <legend>Sign Up Form</legend>
 
-                <br><br><input type="text" name="lname" required placeholder="Last Name" required>
+            <form action="#" method="post" name="f1" onsubmit="return chkpwd()" enctype="multipart/form-data">
+                <input type="text" name="fname" placeholder="First Name" required>
 
-                <br> <br><input type="email" name="email" required placeholder="Email" required>
+                <br><br><input type="text" name="lname" placeholder="Last Name" required>
 
-                <br> <br><input type="password" name="password" id="pwd" required placeholder="Password" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*\W).{8,}"
-                    bookname="Must contain at least 8 characters, including one uppercase letter, one lowercase letter, one number, and one special character." required>
-                <button type="button" onclick="showpwd()">&#128065;</button><br />
+                <br><br><input type="email" name="email" placeholder="Email" required>
 
-                <br><br><input type="password" name="cpassword" required placeholder="Confirm Password" required>
+                <br><br><input type="password" name="password" id="pwd" placeholder="Password" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*\W).{8,}"
+                    title="Must contain at least 8 characters, including one uppercase letter, one lowercase letter, one number, and one special character." required>
+                <button type="button" onclick="showpwd()">&#128065;</button>
 
-                <br><br><input type="submit" name="register" value="Signup">
+                <br><br><input type="password" name="cpassword" placeholder="Confirm Password" required>
 
-            </fieldset>
-        </form>
+                <br><br><label for="uploadimage" style="font-size: 20px;">Upload Profile Image:</label>
+                <input type="file" name="uploadimage" accept="image/*" required>
+
+                <br><br><input type="submit" name="signup" value="Signup">
+
+            </form>
+        </fieldset>
     </main>
+    <?php include './include/footer.php'; ?>
 
 </body>
 
 </html>
 
 <script>
-    function showpwd() {
-        let x = document.getElementById('pwd');
-        if (x.type == "password") {
-            x.type = "text";
-        } else {
-            x.type = "password";
-        }
-    }
-
     function chkpwd() {
         let p1 = document.f1.password.value;
         let p2 = document.f1.cpassword.value;
 
         if (p1 == p2) {
             return true;
-        } else {
-            alert("Password Mismatch");
-            return false;
+        }
+        alert("Password Mismatch");
+        return false;
+    }
 
+    function showpwd() {
+        let x = document.getElementById('pwd');
+
+        if (x.type == "password")
+            x.type = "text";
+        else {
+            x.type = "password";
         }
     }
 </script>
 
-
 <?php
-if (isset($_POST['register'])) {
+if (isset($_POST['signup'])) {
     $fname = $_POST['fname'];
     $lname = $_POST['lname'];
     $email = $_POST['email'];
     $password = $_POST['password'];
 
-    // Perform registration logic here
-    $query = "INSERT INTO signup (fname, lname, email, password) VALUES ('$fname', '$lname', '$email', '$password')";
+    $filename = $_FILES["uploadimage"]["name"];
+    $tempname = $_FILES["uploadimage"]["tmp_name"];
+    $folder = "uploads/" . $filename;
 
-    $data = mysqli_query($conn, $query);
-    if ($data) {
-        echo "Data Inserted into Database";
+    if (move_uploaded_file($tempname, $folder)) {
+ 
+        $query = "INSERT INTO signup (fname, lname, email, password, image) VALUES ('$fname', '$lname', '$email', '$password', '$folder')";
+        $data = mysqli_query($conn, $query);
+
+        if ($data) {
+            echo "Data and Image Inserted into Database";
+        } else {
+            echo "Failed to Insert into Database";
+        }
     } else {
-        echo "Failed to Insert";
+        echo "Failed to Upload Image";
     }
 }
 ?>

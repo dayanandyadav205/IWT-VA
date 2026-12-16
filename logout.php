@@ -1,7 +1,10 @@
 <?php
+session_start();
+$_SESSION = [];
 session_destroy();
 
-session_unset();
+setcookie("user_email", "", time() - 3600, "/");
+unset($_COOKIE['user_email']);
 
 header("Location: login.php");
 exit();

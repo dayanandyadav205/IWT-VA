@@ -8,34 +8,52 @@
 </head>
 
 <body>
-        <?php include '../include/header.php'; ?>
+    <?php include '../include/header.php'; ?>
 
-    <main>
-        <h1>PHP Functions</h1>
+    <h1>PHP Functions Example 1</h1>
 
-        <?php
-        function separator(int $count)
-        {
-            echo ("<br>");
-            for ($i = 0; $i < $count; $i++) {
-                echo ("*");
-            }
-            echo ("<br>");
+    <?php
+    function separator(int $count) //FUNCTION DECLARE
+    {
+        for ($i = 0; $i < $count; $i++) {
+            echo "A";
         }
-        ?>
+    }
+    separator(5) //FUNCTION CALLING
+    ?>
 
-        Hello students
-        <?php
-        separator(50);
-        ?>
-        This is a lecture on PHP functions
-        <?php
-        separator(70);
-        ?>
+    <h1>PHP Functions Example 2</h1>
+
+    <form action="" method="post">
+        <input type="number" name="user_number" placeholder="Enter a number">
+        <input type="submit" name="submit">
+    </form>
+
+    <?php
+    function oddEven(int $number)
+    {
+        if ($number % 2 == 0) {
+            echo "Number is Even";
+        } else {
+            echo "Number is odd";
+        }
+    }
+
+    if (isset($_POST['submit'])) {
+        $user_input = $_POST['user_number'];
+        oddEven($user_input);
+    }
+    ?>
+
+
+
+
+
+
 
     </main>
 
-        <?php include '../include/footer.php'; ?>
+    <?php include '../include/footer.php'; ?>
 
 </body>
 

@@ -3,10 +3,10 @@
     padding: 0;
 }
 
-/* body {
+body {
     font-family: "Agrave Pro", cursive;
 
-} */
+} 
 
 header {
     background-color: #0B3C5D;
@@ -261,11 +261,11 @@ footer p {
 
     /* Main of Home page */
     .article2 {
-        position: relative;
+        /* position: relative; */
     }
 
     .article2-child {
-        position: absolute;
+        /* position: absolute; */
         left: 480px;
         top: -10px;
         background-color: red;

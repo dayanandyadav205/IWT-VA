@@ -4,41 +4,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Arrays</title>
 </head>
 
 <body>
-    <?php include '../include/header.php'; ?>
-    <main>
+    <>
         <h2>Indexed Array</h2>
         <?php
-        $fruits = array("apple", "banana", "cherry");
-        echo $fruits[0]; // Outputs: apple
+        $car = array("Maruti", "TATA", "HONDA");
+        echo $car[0] . " " . $car[1] . " " . $car[2];
         ?>
-
-        <br /><br />
 
         <h2>Associative Array</h2>
         <?php
-        $person = array("name" => "Dayanand Yadav", "city" => "Barwaha");
-        echo $person["name"];
+        $car = array("Name" => "Maruti", "Model" => "800");
+        echo $car["Name"] . " " . $car["Model"];
         ?>
-
-        <br /><br />
 
         <h2>Multidimensional Array</h2>
         <?php
-        $cars = array(
-            array("Maruti", 22, 18),
-            array("TATA", 15, 13)
+        $car = array(
+            array("Maruti", "800", 5000000),
+            array("TATA", "T5000", 5000000)
         );
-        echo $cars[0][0] . ": In stock: " . $cars[0][1] . ", sold: " . $cars[0][2] . ".<br>";
-        echo $cars[1][0] . ": In stock: " . $cars[1][1] . ", sold: " . $cars[1][2] . ".<br>";
+
+        echo $car[0][0]." ". $car[0][1] ." ". $car[0][2];
+        echo "<br/>";
+        echo $car[1][0] ." ". $car[1][1] ." ". $car[1][2];
+
         ?>
 
-    </main>
-    <?php include '../include/footer.php'; ?>
-
+        </main>
 </body>
 
 </html>

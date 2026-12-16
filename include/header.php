@@ -1,3 +1,10 @@
+<?php
+// Start session safely if not already started on the parent page
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+?>
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -54,6 +61,7 @@
                     <li><a href="/HTML_Topics/browser-architecture.php">Web Browser Architecture</a></li>
                 </ul>
             </li>
+
             <li class="dropdown"><a href="#">CSS Topics &#9660;</a>
                 <ul class="dropdown-menu">
                     <li><a href="/CSS_topics/selectors.php">CSS Selectors</a></li>
@@ -64,7 +72,6 @@
                     <li><a href="/CSS_topics/positions.php">CSS The position Property</a></li>
                 </ul>
             </li>
-
 
             <li class="dropdown"><a href="#">JS Topics &#9660;</a>
                 <ul class="dropdown-menu">
@@ -80,49 +87,43 @@
                 </ul>
             </li>
 
-
             <li class="dropdown"><a href="#">XML &#9660;</a>
                 <ul class="dropdown-menu">
                     <li><a href="/IWT_XML_Code/index.php">XML application</a></li>
-
                 </ul>
             </li>
 
             <li class="dropdown"><a href="#">PHP Topics &#9660;</a>
                 <ul class="dropdown-menu">
                     <li><a href="/PHP_Topics/Simple_Program.php">Simple Program</a></li>
-                    <li>................................................</li>
                     <li><a href="/PHP_Topics/decisions_if.php">if Conditions</a></li>
                     <li><a href="/PHP_Topics/decisions_if_else.php">if...else Conditions</a></li>
                     <li><a href="/PHP_Topics/decisions_if_else_if.php">if...else...if Conditions</a></li>
                     <li><a href="/PHP_Topics/decisions_switch_case.php">switch case Conditions</a></li>
-                    <li>................................................</li>
                     <li><a href="/PHP_Topics/loops_for.php">For Loop</a></li>
                     <li><a href="/PHP_Topics/loops_foreach.php">Foreach Loop</a></li>
                     <li><a href="/PHP_Topics/loops_while.php">While Loop</a></li>
                     <li><a href="/PHP_Topics/loop_doWhile.php">Do While Loop</a></li>
-                    <li>................................................</li>
                     <li><a href="/PHP_Topics/arrays.php">Arrays</a></li>
-                    <li>................................................</li>
                     <li><a href="/PHP_Topics/functions.php">Functions</a></li>
-
+                    <li><a href="/PHP_Topics/browser_control.php">Browser Control</a></li>
+                    <li><a href="/PHP_Topics/browser_detection.php">Browser Detection</a></li>
+                    <li><a href="/PHP_Topics/strings.php">Strings</a></li>
+                    <li><a href="/PHP_Topics/form-handling.php">Form Handling</a></li>
+                    <li><a href="/PHP_Topics/file-handling.php">File Handling</a></li>
+                    <li><a href="/PHP_Topics/cookies.php">Cookies</a></li>
+                    <li><a href="/PHP_Topics/oop.php">OOP with PHP</a></li>
             </li>
         </ul>
         </li>
 
-
-        <li>
-            <a href="/signup.php">Sign Up</a>
-        </li>
-
-
-        <li>
-            <a href="/signup.php">Sign Up</a>
-        </li>
-
-        <li>
-            <a href="/login.php">Login</a>
-        </li>
+        <!-- Dynamic Auth Links -->
+        <?php if (isset($_SESSION['email'])): ?>
+            <li><a href="/logout.php">Logout</a></li>
+        <?php else: ?>
+            <li><a href="/signup.php">Sign Up</a></li>
+            <li><a href="/login.php">Login</a></li>
+        <?php endif; ?>
 
         <li>
             <a href="/contact.php">Contact Us</a>

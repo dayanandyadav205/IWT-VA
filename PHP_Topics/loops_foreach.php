@@ -1,29 +1,3 @@
-<?php
-$resultMessage = "";
-
-if (isset($_POST['submit'])) {
-    $marks = $_POST['marks'];
-    $obtainedMarks = 0;
-    $grandTotal = 400;
-    $isValid = true;
-
-    foreach ($marks as $mark) {
-        // Check if input is numeric and between 0 and 100
-        if (!is_numeric($mark) || $mark < 0 || $mark > 100) {
-            $resultMessage = "Please enter marks between 0 & 100.";
-            $isValid = false;
-            break; // PHP foreach supports 'break' to exit the loop immediately
-        }
-        $obtainedMarks += (float)$mark;
-    }
-
-    if ($isValid && count($marks) > 0) {
-        $percentage = ($obtainedMarks / $grandTotal) * 100;
-        $resultMessage = "Percentage: " . number_format($percentage, 2) . "%";
-    }
-}
-?>
-
 <!DOCTYPE html>
 <html>
 
@@ -39,9 +13,20 @@ if (isset($_POST['submit'])) {
             <input type="submit" name="submit" value="Calculate Percentage">
         </form>
 
-        <div id="result">
-            <?php echo htmlspecialchars($resultMessage); ?>
-        </div>
+        <?php
+        if (isset($_POST['submit'])) {
+            $marks = $_POST['marks'];
+            $obtainedMarks = 0;
+            $grandTotal = 400;
+
+            foreach ($marks as $mark) {
+                $obtainedMarks += (float)$mark;
+            }
+            $percentage = ($obtainedMarks / $grandTotal) * 100;
+            echo "Percentageee: " . $percentage . "%";
+        }
+        ?>
+
     </main>
     <?php include '../include/footer.php'; ?>
 
