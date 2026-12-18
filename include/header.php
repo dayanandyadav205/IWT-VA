@@ -1,8 +1,9 @@
 <?php
-// Start session safely if not already started on the parent page
-if (session_status() === PHP_SESSION_NONE) {
-    session_start();
-}
+error_reporting(0);
+
+session_start();
+
+$email = $_SESSION['email'];
 ?>
 
 <!DOCTYPE html>
@@ -11,9 +12,7 @@ if (session_status() === PHP_SESSION_NONE) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <bookname>Document</bookname>
     <link rel="stylesheet" href="/css/style.css">
-    <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&display=swap" rel="stylesheet">
@@ -22,6 +21,9 @@ if (session_status() === PHP_SESSION_NONE) {
 
 <body>
     <!-- This is header section -->
+    <div style="width: 100%; text-align: right;">
+        <h1><?php echo $_SESSION['email']; ?></h1>
+    </div>
     <header>
         <div>
             <img src="/images/logo.png" alt="IWT Logo">
@@ -120,6 +122,7 @@ if (session_status() === PHP_SESSION_NONE) {
         <!-- Dynamic Auth Links -->
         <?php if (isset($_SESSION['email'])): ?>
             <li><a href="/logout.php">Logout</a></li>
+            <li><a href="/dashboard.php">Dashboard</a></li>
         <?php else: ?>
             <li><a href="/signup.php">Sign Up</a></li>
             <li><a href="/login.php">Login</a></li>

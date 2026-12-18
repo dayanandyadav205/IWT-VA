@@ -8,6 +8,8 @@
 </head>
 
 <body>
+    <?php include '../include/header.php'; ?>
+
     <h1>Form Handling</h1>
 
     <h2>PHP GET Method</h2>
@@ -15,6 +17,7 @@
 
     <h2>PHP POST Method</h2>
     <h4><a href="/signup.php">signup.php page </a> (To create a new user)</h4>
+    <?php include '../include/footer.php'; ?>
 
 </body>
 

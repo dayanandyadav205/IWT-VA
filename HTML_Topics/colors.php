@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <bookname>Colors</bookname>
+    <title>Colors</title>
     <style>
         body {
             background-color: #F8F9FA;
@@ -57,9 +57,6 @@
         </div>
 
         <br>
-
-        <h3>For more details please download PPT of Unit-II from <a href="/downloads.php">Downloads</a> </h3>
-
 
     </main>
 

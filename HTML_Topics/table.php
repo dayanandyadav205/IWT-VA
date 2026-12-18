@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <bookname>Tables</bookname>
+    <title>Tables</title>
     <style>
         table {
             border-collapse: collapse;
@@ -174,9 +174,6 @@
                 <td>A</td>
             </tr>
         </table>
-
-        <h3>For more details please download PPT of Unit-II from <a href="/downloads.php">Downloads</a> </h3>
-
     </main>
 
     <?php include '../include/footer.php'; ?>

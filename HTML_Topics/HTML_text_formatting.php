@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <bookname>HTML_text_formatting</bookname>
+    <title>HTML_text_formatting</title>
     <link rel="stylesheet" href="/style.css">
 </head>
 
@@ -22,7 +22,6 @@
         <p>This is <mark style="background-color: lightblue;">Section A</mark></p>
         <p>Price <del>Rs. 999</del> Rs. 899</p>
 
-        <h3>For more details please download PPT of Unit-II from <a href="/downloads.php">Downloads</a> </h3>
 
     </main>
 

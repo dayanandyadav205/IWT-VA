@@ -44,13 +44,6 @@
         oddEven($user_input);
     }
     ?>
-
-
-
-
-
-
-
     </main>
 
     <?php include '../include/footer.php'; ?>

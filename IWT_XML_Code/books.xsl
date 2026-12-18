@@ -49,7 +49,7 @@
             <xsl:sort select="price" data-type="number" order="ascending" />
             <tr>
               <td>
-                <xsl:value-of select="bookname" />
+                <xsl:value-of select="title" />
               </td>
               <td>
                 <xsl:value-of select="author" />

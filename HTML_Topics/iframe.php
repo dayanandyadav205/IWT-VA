@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <bookname>Document</bookname>
+    <title>Document</title>
 </head>
 
 <body>
@@ -25,9 +25,8 @@
 
         <br>
         <h2>Embedd Youtube Video on your webpage</h2>
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/aRGdDy18qfY?si=DfzTjEo4Pcz7egpg" bookname="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/aRGdDy18qfY?si=DfzTjEo4Pcz7egpg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-        <h3>For more details please download PPT of Unit-II from <a href="/downloads.php">Downloads</a> </h3>
     </main>
     <?php include '../include/footer.php'; ?>
 </body>

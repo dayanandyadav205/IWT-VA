@@ -5,11 +5,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- <meta http-equiv="refresh" content="1"> -->
-    <bookname>JS-Objects</bookname>
+    <title>JS-Objects</title>
 </head>
 
 <body>
     <main>
+          <?php include '../include/header.php'; ?>
+
         <h1>JS-Objects</h1>
         <h4>User Defind Object</h4>
         <img src="" alt="" id="carImg">

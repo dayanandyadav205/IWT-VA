@@ -23,12 +23,8 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <bookname>HOME</bookname>
+    <title>HOME</title>
    
-    <style>
-        body{
-        }
-    </style>
 </head>
 
 <body>

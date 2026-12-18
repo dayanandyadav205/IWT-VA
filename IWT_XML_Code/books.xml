@@ -5,7 +5,7 @@
          
    <book>
       <author>Gambardella, Matthew</author>
-      <bookname>XML Developer's Guide</bookname>
+      <title>XML Developer's Guide</title>
       <genre>Computer</genre>
       <price>5.0000</price>
       <publish_date>2000-10-01</publish_date>
@@ -13,7 +13,7 @@
    </book>
    <book>
       <author>Ralls, Kim</author>
-      <bookname>Midnight Rain</bookname>
+      <title>Midnight Rain</title>
       <genre>Fantasy</genre>
       <price>5.95</price>
       <publish_date>2000-12-16</publish_date>
@@ -21,7 +21,7 @@
    </book>
    <book>
       <author>Corets, Eva</author>
-      <bookname>Maeve Ascendant</bookname>
+      <title>Maeve Ascendant</title>
       <genre>Fantasy</genre>
       <price>5.95</price>
       <publish_date>2000-11-17</publish_date>
@@ -31,7 +31,7 @@
    </book>
    <book>
       <author>Corets, Eva</author>
-      <bookname>Oberon's Legacy</bookname>
+      <title>Oberon's Legacy</title>
       <genre>Fantasy</genre>
       <price>5.95</price>
       <publish_date>2001-03-10</publish_date>
@@ -42,7 +42,7 @@
    </book>
    <book>
       <author>Corets, Eva</author>
-      <bookname>The Sundered Grail</bookname>
+      <title>The Sundered Grail</title>
       <genre>Fantasy</genre>
       <price>5.95</price>
       <publish_date>2001-09-10</publish_date>
@@ -52,7 +52,7 @@
    </book>
    <book>
       <author>Knorr, Stefan</author>
-      <bookname>Creepy Crawlies</bookname>
+      <title>Creepy Crawlies</title>
       <genre>Horror</genre>
       <price>4.95</price>
       <publish_date>2000-12-06</publish_date>
@@ -61,7 +61,7 @@
    </book>
    <book>
       <author>Kress, Peter</author>
-      <bookname>Paradox Lost</bookname>
+      <title>Paradox Lost</title>
       <genre>Science Fiction</genre>
       <price>6.95</price>
       <publish_date>2000-11-02</publish_date>
@@ -71,7 +71,7 @@
    </book>
    <book>
       <author>O'Brien, Tim</author>
-      <bookname>Microsoft .NET: The Programming Bible</bookname>
+      <title>Microsoft .NET: The Programming Bible</title>
       <genre>Computer</genre>
       <price>36.95</price>
       <publish_date>2000-12-09</publish_date>
@@ -80,7 +80,7 @@
    </book>
    <book>
       <author>O'Brien, Tim</author>
-      <bookname>MSXML3: A Comprehensive Guide</bookname>
+      <title>MSXML3: A Comprehensive Guide</title>
       <genre>Computer</genre>
       <price>36.95</price>
       <publish_date>2000-12-01</publish_date>
@@ -90,7 +90,7 @@
    </book>
    <book>
       <author>Galos, Mike</author>
-      <bookname>Visual Studio 7: A Comprehensive Guide</bookname>
+      <title>Visual Studio 7: A Comprehensive Guide</title>
       <genre>Computer</genre>
       <price>49.95</price>
       <publish_date>2001-04-16</publish_date>

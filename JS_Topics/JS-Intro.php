@@ -4,11 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <bookname>JS Introduction</bookname>
+    <title>JS Introduction</title>
 
 </head>
 
 <body>
+        <?php include '../include/header.php'; ?>
+
     <script>
         function changeText(){
             document.getElementById('myPara').innerHTML = "Hello I am JavaScript";

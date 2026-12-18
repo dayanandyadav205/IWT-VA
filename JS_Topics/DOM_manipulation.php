@@ -5,11 +5,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- <meta http-equiv="refresh" content="1"> -->
-  <bookname>DOM_manipulation</bookname>
+  <title>DOM_manipulation</title>
 </head>
 
 <body>
-   <?php include '../include/header.php'; ?>
+  <?php include '../include/header.php'; ?>
   <main>
     <h1>DOM_manipulation</h1>
     <h4>User Defind Object</h4>
@@ -40,7 +40,7 @@
     </script>
 
     <script>
-      
+
     </script>
   </main>
 </body>

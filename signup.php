@@ -1,5 +1,31 @@
 <?php
+error_reporting(E_ALL);
 include 'connection.php';
+
+if (isset($_POST['signup'])) {
+    $fname = $_POST['fname'];
+    $lname = $_POST['lname'];
+    $email = $_POST['email'];
+    $password = $_POST['password'];
+
+    $filename = $_FILES["uploadimage"]["name"];
+    $tempname = $_FILES["uploadimage"]["tmp_name"];
+    $folder = "uploads/" . $filename;
+
+    if (move_uploaded_file($tempname, $folder)) {
+
+        $query = "INSERT INTO signup (fname, lname, email, password, image) VALUES ('$fname', '$lname', '$email', '$password', '$folder')";
+        $data = mysqli_query($conn, $query);
+
+        if ($data) {
+            echo "Data and Image Inserted into Database";
+        } else {
+            echo "Failed to Insert into Database";
+        }
+    } else {
+        echo "Failed to Upload Image";
+    }
+}
 ?>
 
 <!DOCTYPE html>
@@ -49,8 +75,6 @@ include 'connection.php';
             </form>
         </fieldset>
     </main>
-    <?php include './include/footer.php'; ?>
-
 </body>
 
 </html>
@@ -77,30 +101,3 @@ include 'connection.php';
         }
     }
 </script>
-
-<?php
-if (isset($_POST['signup'])) {
-    $fname = $_POST['fname'];
-    $lname = $_POST['lname'];
-    $email = $_POST['email'];
-    $password = $_POST['password'];
-
-    $filename = $_FILES["uploadimage"]["name"];
-    $tempname = $_FILES["uploadimage"]["tmp_name"];
-    $folder = "uploads/" . $filename;
-
-    if (move_uploaded_file($tempname, $folder)) {
- 
-        $query = "INSERT INTO signup (fname, lname, email, password, image) VALUES ('$fname', '$lname', '$email', '$password', '$folder')";
-        $data = mysqli_query($conn, $query);
-
-        if ($data) {
-            echo "Data and Image Inserted into Database";
-        } else {
-            echo "Failed to Insert into Database";
-        }
-    } else {
-        echo "Failed to Upload Image";
-    }
-}
-?>

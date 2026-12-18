@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <bookname>Hyperlinks</bookname>
+    <title>Hyperlinks</title>
 </head>
 
 <body>
@@ -25,8 +25,6 @@
 
         <h1 id="ch4">Chapter4</h1>
         <a href="#top">Go to Top</a>
-
-        <h3>For more details please download PPT of Unit-II from <a href="/downloads.php">Downloads</a> </h3>
 
     </main>
 

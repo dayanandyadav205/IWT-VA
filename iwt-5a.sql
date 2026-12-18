@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Nov 18, 2026 at 03:01 PM
+-- Generation Time: Dec 17, 2026 at 03:18 PM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -31,15 +31,20 @@ CREATE TABLE `signup` (
   `fname` varchar(50) NOT NULL,
   `lname` varchar(50) NOT NULL,
   `email` varchar(50) NOT NULL,
-  `password` varchar(10) NOT NULL
+  `password` varchar(10) NOT NULL,
+  `image` varchar(255) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 --
 -- Dumping data for table `signup`
 --
 
-INSERT INTO `signup` (`fname`, `lname`, `email`, `password`) VALUES
-('Bhanupriya', 'Jogi', 'bhanupriya@gmail.com', 'Abc@12345');
+INSERT INTO `signup` (`fname`, `lname`, `email`, `password`, `image`) VALUES
+('Aanchal', 'Patidar', 'aanchal@gmail.com', 'Abc@12345', 'uploads/image2.jpg'),
+('Amit', 'Gurjar', 'amit@gmail.com', 'Abc@12345', ''),
+('Bhanupriya', 'Jogi', 'bhanupriya@gmail.com', 'Abc@12345', ''),
+('Dayanand', 'Yadav', 'dayanandyadav205@gmail.com', 'Abc@12345', ''),
+('Sunil', 'Kumar', 'sunil@gmail.com', 'Abc@12345', 'uploads/image1.jpg');
 
 --
 -- Indexes for dumped tables

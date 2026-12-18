@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="refresh" content="10">
 
-    <bookname>Meta</bookname>
+    <title>Meta</title>
 </head>
 
 <body>
@@ -23,8 +23,6 @@
         <img src="/images/meta.png" alt="meta tags">
 
         <h2>We used all meta tags in the head section of index.php page during classroom session</h2>
-
-        <h3>For more details please download PPT of Unit-II from <a href="/downloads.php">Downloads</a> </h3>
     </main>
 
     <?php include '../include/footer.php'; ?>

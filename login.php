@@ -2,31 +2,52 @@
 include 'connection.php';
 session_start();
 
+// 1. Auto-login if a valid remember_token cookie exists
+if (!isset($_SESSION['email']) && isset($_COOKIE['remember_token'])) {
+    $token = $_COOKIE['remember_token'];
+    $result = mysqli_execute_query($conn, "SELECT email FROM signup WHERE remember_token = ?", [$token]);
+    
+    if ($row = mysqli_fetch_assoc($result)) {
+        $_SESSION['email'] = $row['email'];
+        header("Location: dashboard.php");
+        exit();
+    }
+}
+
+$error = "";
+
 if (isset($_POST['login'])) {
-    $email = $_POST['email'];
+    $email = trim($_POST['email']);
     $password = $_POST['password'];
 
-    $query = "SELECT * FROM signup WHERE email='$email' AND password='$password'";
-    $data = mysqli_query($conn, $query);
+    $result = mysqli_execute_query($conn, "SELECT password FROM signup WHERE email = ?", [$email]);
 
+    if ($row = mysqli_fetch_assoc($result)) {
+        // Note: Use password_verify($password, $row['password']) if passwords are hashed on signup
+        if ($password === $row['password']) {
+            $_SESSION['email'] = $email;
 
-    if (mysqli_num_rows($data) == 1) {
-        $_SESSION['email'] = $email; // Store email in session
+            if (isset($_POST['remember'])) {
+                $token = bin2hex(random_bytes(32));
+                mysqli_execute_query($conn, "UPDATE signup SET remember_token = ? WHERE email = ?", [$token, $email]);
 
-        // Check if "Remember Me" is checked
-        if (isset($_POST['remember'])) {
-            // Set cookie for 01 days (86400 seconds = 01 day)
-            setcookie("user_email", $email, time() + 86400, "/");
-        } else {
-            // Clear the cookie if unchecked (- 3600 = 1 hour past from the current time)
-            setcookie("user_email", "", time() - 3600, "/");
+                setcookie("remember_token", $token, [
+                    'expires'  => time() + (86400 * 30), // 30 days
+                    'path'     => '/',
+                    'httponly' => true,
+                    'samesite' => 'Lax'
+                ]);
+            } else {
+                mysqli_execute_query($conn, "UPDATE signup SET remember_token = NULL WHERE email = ?", [$email]);
+                setcookie("remember_token", "", ['expires' => time() - 3600, 'path' => '/']);
+            }
+
+            header("Location: dashboard.php");
+            exit();
         }
-
-        header("Location: dashboard.php");  // Redirect to index.php after successful login
-        exit();
-    } else {
-        echo "Login Failed";
     }
+
+    $error = "Login Failed: Incorrect Email or Password";
 }
 ?>
 <!DOCTYPE html>
@@ -38,43 +59,39 @@ if (isset($_POST['login'])) {
     <title>Login</title>
     <link rel="stylesheet" href="/style.css">
     <style>
-        main {
-            padding: 20px;
-        }
-
         fieldset {
-            padding: 20px;
             width: 40%;
+            padding: 20px;
         }
 
-        input {
-            width: 250px;
-            height: 30px;
+        input,
+        p {
+            font-size: 25px;
         }
     </style>
 </head>
 
 <body>
     <?php include './include/header.php'; ?>
+    <main>
+        <?php if (!empty($error)): ?>
+            <p style="color: red;"><?php echo htmlspecialchars($error); ?></p>
+        <?php endif; ?>
 
-    <form action="" method="post" autocomplete="on">
-        <fieldset>
-            <legend>Login</legend>
-            <input type="email" name="email" placeholder="Email" required>
-            <br><br>
-            <input type="password" name="password" placeholder="Password" required>
-
-            <!-- Remember Me Checkbox -->
-            <br /><br />
-            Remember Me: <input type="checkbox" name="remember" <?php echo isset($_COOKIE['user_email']) ? 'checked' : ''; ?>>
-            <br><br>
-
-            <input type="submit" name="login" value="Login">
-        </fieldset>
-    </form>
-
+        <form action="" method="post" autocomplete="on">
+            <fieldset>
+                <legend>Login</legend>
+                <input type="email" name="email" placeholder="Email" autocomplete="username" required>
+                <br><br>
+                <input type="password" name="password" placeholder="Password" autocomplete="current-password" required>
+                <br><br>
+                Remember Me: <input type="checkbox" name="remember" <?php echo isset($_COOKIE['remember_token']) ? 'checked' : ''; ?>>
+                <br><br>
+                <input type="submit" name="login" value="Login">
+            </fieldset>
+        </form>
+    </main>
     <?php include './include/footer.php'; ?>
-
 </body>
 
 </html>

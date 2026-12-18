@@ -7,7 +7,7 @@
 </head>
 
 <body>
-        <?php include '../include/header.php'; ?>
+    <?php include '../include/header.php'; ?>
 
     <h1>PHP Decision</h1>
     <h2>If else conditions</h2>
@@ -28,7 +28,7 @@
     }
     ?>
 
-        <?php include '../include/footer.php'; ?>
+    <?php include '../include/footer.php'; ?>
 
 </body>
 

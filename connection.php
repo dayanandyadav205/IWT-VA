@@ -1,12 +1,12 @@
 <?php
 $host = "localhost";
 $user = "root"; 
-$password = "";
+$password = "root";
 $database = "iwt-5a";
 
 $conn = mysqli_connect($host, $user, $password, $database);
 if ($conn) {
-    echo "Connection successful";
+    // echo "Connection successful";
 }else {
     echo "connection failed";
 }

@@ -3,7 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
-    <bookname>Dark Mode Toggle with Icon</bookname>
+    <title>Dark Mode Toggle with Icon</title>
     <style>
         .dark-mode {
             background-color: #000000;
@@ -14,7 +14,8 @@
 
 <body>
 
-    
+        <?php include '../include/header.php'; ?>
+
         <h1>DHTML Example</h1>
         <h2>Theme Switcher</h2>
         <p>Click the button below to switch the page theme.</p>

@@ -7,7 +7,7 @@
 </head>
 
 <body>
-
+  <?php include '../include/header.php'; ?>
 
   <?php
   $xml = new DOMDocument();

@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <bookname>Website structure</bookname>
+    <title>Website structure</title>
 </head>
 
 <body>
@@ -39,9 +39,6 @@
 Because the includes/ folder uses .php files (header.php and footer.php), your top-level pages (index.html and about.html) would normally need to be saved with a .php extension (e.g., index.php, about.php) and run on a PHP-enabled server for include statements to execute properly
 
 </pre>
-
-        <h3>For more details please download PPT of Unit-II from <a href="/downloads.php">Downloads</a> </h3>
-
 
     </main>
 

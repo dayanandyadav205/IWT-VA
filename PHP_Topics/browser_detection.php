@@ -8,6 +8,8 @@
 </head>
 
 <body>
+    <?php include '../include/header.php'; ?>
+
     <h1>PHP Browser Detection</h1>
     <?php
     $userAgent = $_SERVER['HTTP_USER_AGENT'];
@@ -32,6 +34,9 @@
         echo "You are browsing on a Desktop computer.";
     }
     ?>
+
+    <?php include '../include/footer.php'; ?>
+
 </body>
 
 </html>

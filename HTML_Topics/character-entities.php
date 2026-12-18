@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <bookname>Character entities</bookname>
+    <title>Character entities</title>
 </head>
 
 <body>
@@ -21,7 +21,6 @@
             </pre>
         <img src="/images/ch-entities.jpg" alt="Character entities">
 
-        <h3>For more details please download PPT of Unit-II from <a href="/downloads.php">Downloads</a> </h3>
 
 
     </main>

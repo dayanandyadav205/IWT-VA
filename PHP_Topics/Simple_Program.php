@@ -9,24 +9,25 @@
 
 <body>
     <?php include '../include/header.php'; ?>
-    <h1>PHP Simple Program 1</h1>
-    
-    <?php
-    echo "Hello World!";
-    ?>
+    <main>
+        <h1>PHP Simple Program 1</h1>
 
-    <h1>PHP Simple Program 2</h1>
-    <form action="" method="post">
-        <input type="text" name="fname" id="">
-        <input type="submit" name="submit">
-    </form>
-    <?php
-    if (isset($_POST['submit'])) {
-        $fname = $_POST['fname'];
-        echo "Hello:" . $fname;
-    }
-    ?>
+        <?php
+        echo "Hello World!";
+        ?>
 
+        <h1>PHP Simple Program 2</h1>
+        <form action="" method="post">
+            <input type="text" name="fname" id="">
+            <input type="submit" name="submit">
+        </form>
+        <?php
+        if (isset($_POST['submit'])) {
+            $fname = $_POST['fname'];
+            echo "Hello:" . $fname;
+        }
+        ?>
+    </main>
     <?php include '../include/footer.php'; ?>
 </body>
 

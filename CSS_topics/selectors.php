@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <bookname>CSS Selectors</bookname>
+    <title>CSS Selectors</title>
     <style>
         img {
             width: 700px;
