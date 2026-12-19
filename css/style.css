@@ -4,9 +4,10 @@
 }
 
 body {
-    font-family: "Agrave Pro", cursive;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+}
 
-} 
 
 header {
     background-color: #0B3C5D;

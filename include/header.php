@@ -15,7 +15,8 @@ $email = $_SESSION['email'];
     <link rel="stylesheet" href="/css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&display=swap" rel="stylesheet">
+</head>
 
 </head>
 
@@ -113,7 +114,7 @@ $email = $_SESSION['email'];
                     <li><a href="/PHP_Topics/strings.php">Strings</a></li>
                     <li><a href="/PHP_Topics/form-handling.php">Form Handling</a></li>
                     <li><a href="/PHP_Topics/file-handling.php">File Handling</a></li>
-                    <li><a href="/PHP_Topics/cookies.php">Cookies</a></li>
+                    <li><a href="/PHP_Topics/cookies_session.php">Cookies & Session</a></li>
                     <li><a href="/PHP_Topics/oop.php">OOP with PHP</a></li>
             </li>
         </ul>

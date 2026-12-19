@@ -6,7 +6,7 @@ session_start();
 if (!isset($_SESSION['email']) && isset($_COOKIE['remember_token'])) {
     $token = $_COOKIE['remember_token'];
     $result = mysqli_execute_query($conn, "SELECT email FROM signup WHERE remember_token = ?", [$token]);
-    
+
     if ($row = mysqli_fetch_assoc($result)) {
         $_SESSION['email'] = $row['email'];
         header("Location: dashboard.php");
@@ -64,8 +64,7 @@ if (isset($_POST['login'])) {
             padding: 20px;
         }
 
-        input,
-        p {
+        input{
             font-size: 25px;
         }
     </style>
@@ -88,6 +87,9 @@ if (isset($_POST['login'])) {
                 Remember Me: <input type="checkbox" name="remember" <?php echo isset($_COOKIE['remember_token']) ? 'checked' : ''; ?>>
                 <br><br>
                 <input type="submit" name="login" value="Login">
+                <br><br>
+                <p>Not regitered yet?</p><a href="/signup.php">Sign up here</a>
+
             </fieldset>
         </form>
     </main>

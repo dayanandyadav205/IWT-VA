@@ -41,8 +41,7 @@ if (isset($_POST['signup'])) {
             padding: 20px;
         }
 
-        input,
-        p {
+        input {
             font-size: 25px;
         }
     </style>
@@ -71,10 +70,14 @@ if (isset($_POST['signup'])) {
                 <input type="file" name="uploadimage" accept="image/*" required>
 
                 <br><br><input type="submit" name="signup" value="Signup">
+                <br><br>
+                <p>Already registered?</p><a href="/login.php">Login here</a>
 
             </form>
         </fieldset>
     </main>
+    <?php include './include/footer.php'; ?>
+
 </body>
 
 </html>
