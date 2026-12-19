@@ -8,23 +8,26 @@
 </head>
 
 <body>
-    <?php include '../include/header.php'; ?>
+     <?php include '../include/header.php'; ?>
 
     <main>
-        <h1>Character entities</h1>
-        <pre>
-        Character entities (also called character references) are special escape codes in HTML used to display reserved characters, symbols, or characters that are hard to type on a standard keyboard. Every entity starts with an ampersand (&) and ends with a semicolon (;). 
+        <h1>Character Entities</h1>
 
-        Why They Are Used
-        Avoid code conflicts: Symbols like < and > tell the browser to start or end HTML tags. Using an entity lets you show them as plain text.
-        Display special symbols: Easily insert currency signs, copyright marks, math symbols, or non-breaking spaces.
-            </pre>
-        <img src="/images/ch-entities.jpg" alt="Character entities">
-
-
-
+        <p>Indian Rupees Symbol: &#8377;</p>
+        <p>The Indian rupee sign: &#8377;</p>
+        <p>The cent sign: &cent;</p>
+        <p>The trademark sign: &trade;</p>
+        <p>The pound sign: &pound;</p>
+        <p>The yen sign: &yen;</p>
+        <p>The copyright sign: &copy;</p>
+        <p>The registered trademark sign: &reg;</p>
+        <p>Up-Pointing Triangles: &#9650; &#9651;</p>
+        <p>Down-Pointing Triangles: &#9660; &#9661;</p>
+        <p>Left-Pointing Triangles:  &#9664; &#9665;</p>
+        <p>Right-Pointing Triangles: &#9654; &#9655;</p>
+        <p>Toggle Navigation Menu: &#9776;</p>
+        <p>Eye button to show password: &#128065;</p>
     </main>
-
     <?php include '../include/footer.php'; ?>
 
 </body>

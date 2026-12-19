@@ -9,7 +9,7 @@
 
 <body>
     <?php include '../include/header.php'; ?>
-    <main>
+   
         <h1>XHTML</h1>
         <pre>
         XHTML stands for EXtensible HyperText Markup Language
@@ -17,17 +17,18 @@
         XHTML is HTML defined as an XML application
         XHTML is supported by all major browsers
     </pre>
-        <div>
-            <img src="/images/xhtml1.jpg" alt="xhtml1">
-            <img src="/images/xhtml2.jpg" alt="xhtml2">
-            <img src="/images/xhtml3.jpg" alt="xhtml3">
-            <img src="/images/xhtml4.jpg" alt="xhtml4">
-            <img src="/images/xhtml5.jpg" alt="xhtml5">
-            <img src="/images/xhtml6.jpg" alt="xhtml6">
-        </div>
+
 
         </div>
-    </main>
+
+        <img src="/images/xhtml1.jpg" alt="xhtml1">
+        <br/><img src="/images/xhtml2.jpg" alt="xhtml2">
+        <br/><img src="/images/xhtml3.jpg" alt="xhtml3">
+        <br/><img src="/images/xhtml4.jpg" alt="xhtml4">
+        <br/><img src="/images/xhtml5.jpg" alt="xhtml5">
+        <br><img src="/images/xhtml6.jpg" alt="xhtml6">
+
+
 
     <?php include '../include/footer.php'; ?>
 
