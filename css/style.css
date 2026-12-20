@@ -73,8 +73,15 @@ nav ul a:hover {
 .dropdown-menu {
     display: none;
     position: absolute;
-    width: 250%;
-    background-color: navy;
+    width: 300%;
+    background-color: #0F172A;
+    max-height: 80vh;
+    /* Prevents dropdown from going past the bottom of the screen */
+    overflow-y: auto;
+    /* Enables vertical scrolling for items 14+ */
+    overflow-x: hidden;
+    /* Prevents horizontal scrollbar */
+    z-index: 1001;
 }
 
 
@@ -260,20 +267,6 @@ footer p {
         /* flex-direction: column; */
     }
 
-    /* Main of Home page */
-    .article2 {
-        /* position: relative; */
-    }
-
-    .article2-child {
-        /* position: absolute; */
-        left: 480px;
-        top: -10px;
-        background-color: red;
-        color: white;
-        border: 2px solid black;
-        border-radius: 10px;
-    }
 
     footer {
         text-align: center;

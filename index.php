@@ -62,10 +62,7 @@
                 <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Amet asperiores recusandae hic sit, nemo eum itaque eligendi excepturi. Minus, impedit culpa officia, perspiciatis eius, nemo eaque quas magnam vel vitae consectetur repellat maxime eveniet totam laborum voluptatibus labore dolores corrupti. Quibusdam saepe ratione optio tempore minima. Rerum corporis totam vel molestias assumenda quos, voluptate aspernatur repellat adipisci expedita, eius quibusdam consequatur. Culpa voluptas repudiandae doloremque blanditiis consequatur unde nihil recusandae! Natus ullam accusantium eaque reiciendis necessitatibus voluptatibus doloremque vero cupiditate rerum laudantium odio esse pariatur sed ad sapiente assumenda in, dolores consequatur tenetur nisi provident. In excepturi explicabo odit. Commodi.</p>
             </article>
 
-            <article class="article2">
-                <article class="article2-child">
-                    <p>Done</p>
-                </article>
+            <article>
                 <h1>HTML</h1>
                 <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Amet asperiores recusandae hic sit, nemo eum itaque eligendi excepturi. Minus, impedit culpa officia, perspiciatis eius, nemo eaque quas magnam vel vitae consectetur repellat maxime eveniet totam laborum voluptatibus labore dolores corrupti. Quibusdam saepe ratione optio tempore minima. Rerum corporis totam vel molestias assumenda quos, voluptate aspernatur repellat adipisci expedita, eius quibusdam consequatur. Culpa voluptas repudiandae doloremque blanditiis consequatur unde nihil recusandae! Natus ullam accusantium eaque reiciendis necessitatibus voluptatibus doloremque vero cupiditate rerum laudantium odio esse pariatur sed ad sapiente assumenda in, dolores consequatur tenetur nisi provident. In excepturi explicabo odit. Commodi.</p>
             </article>

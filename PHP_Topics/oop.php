@@ -1,55 +1,64 @@
 <?php
-class BankAccount
+
+class GradeCalculator
 {
-    public function __construct(public $balance = 1000) {}
+    private array $marks;
+    private float $total;
 
-    public function deposit(float $amount)
+    public function __construct(array $marks, float $total = 400)
     {
-        if ($amount <= 0) {
-            return "Invalid amount";
-        }
-        $this->balance += $amount;
-        return "Deposited ₹$amount";
+        $this->marks = $marks;
+        $this->total = $total;
     }
 
-    public function withdraw(float $amount)
+    public function percentage(): float
     {
-        if ($amount <= 0 || $amount > $this->balance) {
-            return "Insufficient balance";
+        $obtained = 0;
+
+        for ($i = 0; $i < count($this->marks); $i++) {
+            $obtained += (float)$this->marks[$i];
         }
-        $this->balance -= $amount;
-        return "Withdrew ₹$amount";
+
+        return round(($obtained / $this->total) * 100, 2);
     }
-}
-
-$account = new BankAccount((float) ($_POST['balance'] ?? 1000));
-$msg = "";
-
-if ($_POST) {
-    $amt = (float) $_POST['amount'];
-    if (isset($_POST['deposit'])) $msg = $account->deposit($amt);
-    if (isset($_POST['withdraw'])) $msg = $account->withdraw($amt);
-    if (isset($_POST['reset'])) $account->balance = 1000;
 }
 ?>
+
 <!DOCTYPE html>
 <html>
 
+<head>
+    <style>
+        input {
+            width: 300px;
+            /* height: 30px; */
+            font-size: 20px;
+        }
+    </style>
+</head>
+
 <body>
     <?php include '../include/header.php'; ?>
+    <main>
+        <h1>PHP OOP </h1>
+        <h2>Percentage Calculator</h2>
+        <form method="POST">
+            <input type="number" name="marks[]" placeholder="Subject 1 marsk out of 100" required><br>
+            <input type="number" name="marks[]" placeholder="Subject 2 marsk out of 100" required><br>
+            <input type="number" name="marks[]" placeholder="Subject 3 marsk out of 100" required><br>
+            <input type="number" name="marks[]" placeholder="Subject 4 marsk out of 100" required><br>
+            <input type="submit" name="submit" value="Calculate Percentage">
+        </form>
 
-    <h1>OOP With PHP</h1>
-    <h2>Balance: &#8377;<?= $account->balance ?></h2>
+        <?php
+        if (isset($_POST['submit'])) {
+            $calc = new GradeCalculator($_POST['marks']);
+            echo "Percentage: " . $calc->percentage() . "%";
+        }
+        ?>
 
-    <form method="POST">
-        <input type="hidden" name="balance" value="<?= $account->balance ?>">
-        <input type="number" name="amount" placeholder="Amount">
-        <button name="deposit">Deposit</button>
-        <button name="withdraw">Withdraw</button>
-        <button name="reset">Reset</button>
-    </form>
-
-    <p><?= $msg ?></p>
+    </main>
+    <?php include '../include/footer.php'; ?>
 </body>
 
 </html>

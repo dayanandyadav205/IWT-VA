@@ -1,15 +1,22 @@
 <!DOCTYPE html>
 <html>
 
+<head>
+    <style>
+        input {
+            width: 70%;
+        }
+    </style>
+</head>
 <body>
     <?php include '../include/header.php'; ?>
     <main>
         <h1>PHP Foreach Loop</h1>
         <form method="POST" action="">
-            <input type="text" name="marks[]" placeholder="Subject 1" required><br>
-            <input type="text" name="marks[]" placeholder="Subject 2" required><br>
-            <input type="text" name="marks[]" placeholder="Subject 3" required><br>
-            <input type="text" name="marks[]" placeholder="Subject 4" required><br>
+            <input type="number" name="marks[]" placeholder="Subject 1 marsk out of 100" required><br>
+            <input type="number" name="marks[]" placeholder="Subject 2 marsk out of 100" required><br>
+            <input type="number" name="marks[]" placeholder="Subject 3 marsk out of 100" required><br>
+            <input type="number" name="marks[]" placeholder="Subject 4 marsk out of 100" required><br>
             <input type="submit" name="submit" value="Calculate Percentage">
         </form>
 
