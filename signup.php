@@ -6,7 +6,7 @@ if (isset($_POST['signup'])) {
     $fname = $_POST['fname'];
     $lname = $_POST['lname'];
     $email = $_POST['email'];
-    $password = $_POST['password'];
+    $password = password_hash($_POST['password'], PASSWORD_DEFAULT);
 
     $filename = $_FILES["uploadimage"]["name"];
     $tempname = $_FILES["uploadimage"]["tmp_name"];

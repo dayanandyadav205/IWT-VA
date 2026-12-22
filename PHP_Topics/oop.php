@@ -2,24 +2,15 @@
 
 class GradeCalculator
 {
-    private array $marks;
-    private float $total;
-
-    public function __construct(array $marks, float $total = 400)
-    {
-        $this->marks = $marks;
-        $this->total = $total;
-    }
-
-    public function percentage(): float
+    public function percentage(array $marks, float $total = 400): float
     {
         $obtained = 0;
 
-        for ($i = 0; $i < count($this->marks); $i++) {
-            $obtained += (float)$this->marks[$i];
+        for ($i = 0; $i < count($marks); $i++) {
+            $obtained += (float)$marks[$i];
         }
 
-        return round(($obtained / $this->total) * 100, 2);
+        return round(($obtained / $total) * 100, 2);
     }
 }
 ?>
@@ -29,9 +20,13 @@ class GradeCalculator
 
 <head>
     <style>
+        fieldset {
+            margin: 20px;
+            padding: 20px;
+        }
+
         input {
-            width: 300px;
-            /* height: 30px; */
+            width: 350px;
             font-size: 20px;
         }
     </style>
@@ -43,19 +38,27 @@ class GradeCalculator
         <h1>PHP OOP </h1>
         <h2>Percentage Calculator</h2>
         <form method="POST">
-            <input type="number" name="marks[]" placeholder="Subject 1 marsk out of 100" required><br>
-            <input type="number" name="marks[]" placeholder="Subject 2 marsk out of 100" required><br>
-            <input type="number" name="marks[]" placeholder="Subject 3 marsk out of 100" required><br>
-            <input type="number" name="marks[]" placeholder="Subject 4 marsk out of 100" required><br>
-            <input type="submit" name="submit" value="Calculate Percentage">
+            <fieldset>
+                <input type="number" name="marks[]" placeholder="TOC marks out of 100" required><br><br>
+                <input type="number" name="marks[]" placeholder="DBMS marks out of 100" required><br><br>
+                <input type="number" name="marks[]" placeholder="Cyber Security 3 marks out of 100" required><br><br>
+                <input type="number" name="marks[]" placeholder="IWT marks out of 100" required><br><br>
+                <input type="submit" name="submit" value="Calculate Percentage">
+                <br><br>
+
+                <?php
+                if (isset($_POST['submit'])) {
+                    // 1. Create the object with empty parentheses
+                    $calc = new GradeCalculator();
+
+                    // 2. Pass the form data directly into the method
+                    echo  "<h2>Percentage: " . $calc->percentage($_POST['marks']) . "%"."</h2>";
+                }
+                ?>
+            </fieldset>
         </form>
 
-        <?php
-        if (isset($_POST['submit'])) {
-            $calc = new GradeCalculator($_POST['marks']);
-            echo "Percentage: " . $calc->percentage() . "%";
-        }
-        ?>
+
 
     </main>
     <?php include '../include/footer.php'; ?>
