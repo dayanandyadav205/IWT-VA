@@ -15,15 +15,15 @@
 
         <?php
         // 1. Connect to the MySQL server without specifying a database
-        $conn = new mysqli("localhost", "root", "12345");
+    $conn = new mysqli("localhost", "root", "Abc@12345678");
 
         if ($conn->connect_error) {
             die("Connection failed: " . $conn->connect_error);
         }
 
         // 2. Select the database using mysqli_select_db()
-        if (mysqli_select_db($conn, "my_db")) {
-            echo "Database 'my_db' selected successfully.";
+        if (mysqli_select_db($conn, "test_db")) {
+            echo "Database 'test_db' selected successfully.";
         } else {
             echo "Error selecting database: " . mysqli_error($conn);
         }

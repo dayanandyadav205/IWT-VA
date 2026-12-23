@@ -16,9 +16,10 @@
         CREATE DATABASE command.</h2>
 
     <?php
-    $conn = new mysqli("localhost", "root", "12345");
+    // include '1_connection.php';
+    $conn = new mysqli("localhost", "root", "Abc@12345678");
 
-    $query = "CREATE DATABASE IF NOT EXISTS my_db";
+    $query = "CREATE DATABASE IF NOT EXISTS test_db";
     $data = mysqli_query($conn, $query);
     if ($data) {
         echo "Database created successfully";

@@ -19,19 +19,22 @@
 
                 <br><br><input type="email" name="email" placeholder="Email" required>
 
+                <br><br><input type="password" name="password" placeholder="password" required>
+
                 <br><br><input type="submit" name="register" value="Register">
             </form>
         </fieldset>
 
         <?php
         mysqli_report(MYSQLI_REPORT_OFF); // Prevents fatal crash on duplicate entry
-        $conn = new mysqli("localhost", "root", "12345", "my_db");
+        $conn = new mysqli("localhost", "root", "Abc@12345678", "test_db");
 
         if (isset($_POST['register'])) {
             $name = $_POST['name'];
             $email = $_POST['email'];
+            $password = password_hash($_POST['password'], PASSWORD_DEFAULT);
 
-            $query = "INSERT INTO users (name, email) VALUES ('$name', '$email')";
+            $query = "INSERT INTO users (name, email, password) VALUES ('$name', '$email', '$password')";
             $data = mysqli_query($conn, $query);
 
             if ($data) {

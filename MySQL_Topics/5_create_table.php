@@ -14,8 +14,8 @@
     <h2>Defines the columns and data types for storing records.</h2>
 
     <?php
-    $conn = new mysqli("localhost", "root", "12345", "my_db");
-    $query = "CREATE TABLE IF NOT EXISTS users
+    $conn = new mysqli("localhost", "root", "Abc@12345678", "test_db");
+    $query = "CREATE TABLE IF NOT EXISTS users_new
     (id INT AUTO_INCREMENT PRIMARY KEY, 
     name VARCHAR(100) NOT NULL, 
     email VARCHAR(100) UNIQUE NOT NULL)";
