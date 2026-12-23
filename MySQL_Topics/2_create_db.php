@@ -11,7 +11,9 @@
     <?php include '../include/header.php'; ?>
 
     <h1>2. Create a Database (CREATE DATABASE)</h1>
-    <h2>If you haven't created a database yet, connect without specifying a $dbname and run the CREATE DATABASE command.</h2>
+    <h2>If you haven't created a database yet, connect 
+        without specifying a $dbname and run the 
+        CREATE DATABASE command.</h2>
 
     <?php
     $conn = new mysqli("localhost", "root", "12345");
