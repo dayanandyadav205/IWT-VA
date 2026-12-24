@@ -14,7 +14,7 @@
         <h2>Retrieves data from a table and loops through the results to display them.</h2>
 
         <?php
-        $conn = new mysqli("localhost", "root", "12345", "my_db");
+        $conn = new mysqli("localhost", "root", "12345678", "test_db");
 
         $query = "SELECT id, name, email FROM users";
 

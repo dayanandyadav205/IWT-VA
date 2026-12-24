@@ -15,7 +15,7 @@
 
         <?php
         mysqli_report(MYSQLI_REPORT_OFF);
-        $conn = new mysqli("localhost", "root", "12345", "my_db");
+        $conn = new mysqli("localhost", "root", "12345678", "test_db");
 
         // Example: Adding a new 'phone' column to the 'users' table
         $query = "ALTER TABLE users ADD COLUMN phone VARCHAR(15) AFTER email";

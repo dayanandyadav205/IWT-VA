@@ -15,9 +15,9 @@
 
         <?php
         mysqli_report(MYSQLI_REPORT_OFF); // Prevents fatal crash on duplicate entry
-        $conn = new mysqli("localhost", "root", "12345", "my_db");
+        $conn = new mysqli("localhost", "root", "12345678", "test_db");
 
-        $query = "UPDATE users SET email = 'gg@example.com' WHERE id = 12";
+        $query = "UPDATE users SET email = 'chanchal1@example.com' WHERE id = 6";
         $data = mysqli_query($conn, $query);
 
         if ($data) {
